@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+
+.fixed-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    padding: 15px 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin: 0 20px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    color: #226dc2; 
+}
+
+
+.tazas {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(img/taza.avif); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    position: relative;
+}
+
+
+.tazas-content {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    letter-spacing: 5px;
+}
+
+.tazas-content p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.social-icons a, .social-share a {
+    color: rgb(247, 247, 250);
+    font-size: 24px;
+    margin: 0 10px;
+    transition: transform 0.3s, color 0.3s;
+    display: inline-block;
+}
+
+.social-icons a:hover, .social-share a:hover {
+    color: #1a35b1;
+    transform: scale(1.2);
+}
+
+.content-wrapper {
+    max-width: 1000px;
+    margin: 100px auto 50px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #4a47ff;
+    display: inline-block;
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+.blog-post {
+    margin-bottom: 40px;
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+ .post-image img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.taza-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.descripcion p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.extra {
+    width: 50%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 50px;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 250px;
+    text-align: center;
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    filter: grayscale(50%); 
+    transition: filter 0.3s, transform 0.3s;
+}
+
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-item:hover img {
+    filter: grayscale(0%); 
+    transform: scale(1.02);
+}
+
+.video-container {
+    margin-bottom: 50px;
+}
+
+.video-responsive {
+    position: relative;
+    padding-bottom: 56.25%; 
+    height: 0;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.video-responsive iframe, .video-responsive video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.video-desc {
+    font-style: italic;
+    color: #666;
+}
+
+.social-share {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.social-share a {
+    color: #333;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #222;
+    color: white;
+}
